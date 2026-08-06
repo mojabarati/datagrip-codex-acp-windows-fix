@@ -1,0 +1,16 @@
+# Diagnostics and local output
+/datagrip-codex-acp-diagnostics-*.txt
+*.log
+*.zip
+
+# PowerShell local artifacts
+*.ps1xml
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,20 @@
+# Sanitized excerpts from the verified incident
+# Usernames, chat IDs, timestamps, and unrelated lines were removed.
+
+INFO  AcpRuntimeManager - Runtime validation passed: npx --version -> 11.6.2
+INFO  AcpRuntimeManager - Installed Node.js v24.13.0
+INFO  AcpPackageInstaller - Installing package '@agentclientprotocol/codex-acp@1.1.9' into %LOCALAPPDATA%\JetBrains\DataGrip2026.2\acp-agents\codex-acp\1.1.9.incomplete
+SEVERE AcpPackageInstaller - Failed to clean up staging dir ...\1.1.9.incomplete
+java.nio.file.FileSystemException: The process cannot access the file because it is being used by another process
+FINE  AcpSessionLifecycleManager - message=Failed to resolve agent start configuration for 'Codex'.
+
+# Separate npm prefix probe
+npm prefix:
+%USERPROFILE%
+
+npm root:
+%USERPROFILE%\node_modules
+
+# Successful isolated checks
+@agentclientprotocol/codex-acp 1.1.9
+codex-cli 0.145.0

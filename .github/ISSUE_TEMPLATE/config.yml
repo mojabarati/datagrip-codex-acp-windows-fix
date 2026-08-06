@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: JetBrains Support
+    url: https://www.jetbrains.com/support/
+    about: Use official support for product defects, licensing, or enterprise-managed environments.
+  - name: JetBrains YouTrack
+    url: https://youtrack.jetbrains.com/issues/LLM
+    about: Search or report AI Assistant product issues.
